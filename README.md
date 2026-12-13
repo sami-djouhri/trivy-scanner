@@ -1,6 +1,5 @@
 # trivy-scanner
 
-![CI](https://github.com/sami-djouhri/trivy-scanner/actions/workflows/ci.yml/badge.svg)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?logo=aquasecurity&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
